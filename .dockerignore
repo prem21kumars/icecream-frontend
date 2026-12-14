@@ -1,0 +1,11 @@
+# Exclude non-runtime and build-output files from Docker build context
+.git
+.gitignore
+.env
+node_modules
+dist
+deploy/DEPLOY.md
+deploy/nginx/icecream-frontend.conf
+Jenkinsfile
+*.md
+*.bat

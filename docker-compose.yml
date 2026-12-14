@@ -1,0 +1,19 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_USE_MOCK: ${VITE_USE_MOCK:-false}
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://31.220.77.166:8003/api}
+        VITE_APP_TITLE: ${VITE_APP_TITLE:-Mountain Enterprises BMS}
+    container_name: icecream-frontend
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8004}:80"
+    networks:
+      - icecream-net
+
+networks:
+  icecream-net:
+    driver: bridge
