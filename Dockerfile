@@ -1,11 +1,19 @@
 # Mountain Enterprises Ice Cream BMS - React/Vite Frontend
-FROM node:20-alpine AS builder
+FROM node:20-alpine AS deps
 
 WORKDIR /app
 
 # Install dependencies
 COPY package*.json ./
 RUN npm ci
+
+# Lint stage (used by CI)
+FROM deps AS lint
+COPY . .
+RUN npm run lint
+
+# Build stage
+FROM deps AS builder
 
 # Build-time environment variables for Vite
 ARG VITE_USE_MOCK=false

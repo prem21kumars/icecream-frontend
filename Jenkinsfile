@@ -41,10 +41,7 @@ pipeline {
 
         stage('Lint & Typecheck') {
             steps {
-                sh '''
-                    docker run --rm -v "$PWD:/app" -w /app node:20-alpine \
-                    sh -c 'npm ci && npm run lint'
-                '''
+                sh "docker build --target lint -t ${APP_NAME}:lint-${IMAGE_TAG} ."
             }
         }
 
