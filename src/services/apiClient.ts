@@ -1,7 +1,7 @@
 import axios, { AxiosInstance, AxiosRequestConfig, AxiosResponse } from 'axios';
 
 // Centralized API Client configured for PHP REST API & MySQL Backend
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://31.220.77.166/icecream/backend/api';
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://31.220.77.166:8003/api';
 export const USE_MOCK_SERVICES = import.meta.env.VITE_USE_MOCK === 'true';
 
 export interface ApiResponse<T = any> {
