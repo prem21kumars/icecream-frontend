@@ -18,7 +18,7 @@ pipeline {
         string(name: 'REMOTE_HOST', defaultValue: '31.220.77.166', description: 'Remote server IP or hostname (for docker-ssh)')
         string(name: 'REMOTE_USER', defaultValue: 'root', description: 'SSH user on remote server')
         string(name: 'REMOTE_DIR', defaultValue: '/opt/icecream-frontend', description: 'Target directory on remote server')
-        string(name: 'APP_PORT', defaultValue: '8004', description: 'Exposed Nginx HTTP port')
+        string(name: 'APP_PORT', defaultValue: '3001', description: 'Exposed Nginx HTTP port')
 
         // Frontend build-time environment variables
         string(name: 'VITE_USE_MOCK', defaultValue: 'false', description: 'Use mock data layer (true/false)')

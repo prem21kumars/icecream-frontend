@@ -7,7 +7,7 @@
    cp .env.example .env
    ```
    Key variables:
-   - `APP_PORT=8004` (exposed host port for Nginx)
+   - `APP_PORT=3001` (exposed host port for Nginx)
    - `VITE_USE_MOCK=false`
    - `VITE_API_BASE_URL=http://31.220.77.166:8003/api`
 2. Build and start the container:
@@ -16,9 +16,9 @@
    ```
 3. Verify the frontend is online:
    ```bash
-   curl -I http://localhost:8004/icecream/
+   curl -I http://localhost:3001/icecream/
    ```
-   Expected response: `HTTP/1.1 200 OK`. Open `http://localhost:8004/icecream/` in your browser.
+   Expected response: `HTTP/1.1 200 OK`. Open `http://localhost:3001/icecream/` in your browser.
 
 ---
 

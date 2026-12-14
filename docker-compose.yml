@@ -10,7 +10,7 @@ services:
     container_name: icecream-frontend
     restart: unless-stopped
     ports:
-      - "${APP_PORT:-8004}:80"
+      - "${APP_PORT:-3001}:80"
     networks:
       - icecream-net
 
